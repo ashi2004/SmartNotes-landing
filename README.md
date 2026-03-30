@@ -1,1 +1,1 @@
-# SmartNotes-landing
+Smart Notes Landing
